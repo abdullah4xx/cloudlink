@@ -45,3 +45,7 @@ Both are unauthenticated hints (address + display name); trust comes from pairin
 Guest Wi-Fi / "AP isolation" blocks device-to-device traffic entirely — nothing (including manual IP) works there.
 If neither discovery method works on your network, use *Connect by IP*: both apps show their own `IP:port` on the Devices screen
 (with a copy button). Firewall: TCP 47616, UDP 47615, UDP 5353.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
