@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # CloudLink (LAN)
 
 Share files between a Linux PC and an Android phone on the same Wi-Fi. No internet, no account, no relay server.
